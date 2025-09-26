@@ -1,6 +1,6 @@
-__Build Status:__ [![Build status](https://build.powershell.org/guestAuth/app/rest/builds/buildType:(id:PolicyFileEditor_PublishStatusToGitHub)/statusIcon)](https://build.powershell.org/project.html?projectId=PolicyFileEditor&tab=projectOverview&guest=1)
+__Build Status:__ [![Build status](https://build.powershell.org/guestAuth/app/rest/builds/buildType:(id:ExileWorldGenerator_PublishStatusToGitHub)/statusIcon)](https://build.powershell.org/project.html?projectId=ExileWorldGenerator&tab=projectOverview&guest=1)
 
-# PolicyFileEditor
+# ExileWorldGenerator
 PowerShell functions and DSC resource wrappers around the TJX.PolFileEditor.PolFile .NET class.
 
 This is for modifying registry.pol files (Administrative Templates) of local GPOs.  The .NET class code and examples of the original usage can be found at https://gallery.technet.microsoft.com/Read-or-modify-Registrypol-778fed6e .
@@ -9,14 +9,14 @@ It was written when I was still very new to both C# and PowerShell, and is prett
 
 ## Quick start
 
-This example shows you how to install PolicyFileEditor from the gallery and use it to set a mandatory screen saver timout with logon:
+This example shows you how to install ExileWorldGenerator from the gallery and use it to set a mandatory screen saver timout with logon:
 
 ```powershell
 Write-host "Trusting PS Gallery"
 Set-PSRepository -Name 'PSGallery' -InstallationPolicy Trusted
 
-Write-Host "Installing PolicyFileEditor V3"
-Install-Module -Name PolicyFileEditor -RequiredVersion 3.0.0 -Scope CurrentUser
+Write-Host "Installing ExileWorldGenerator V3"
+Install-Module -Name ExileWorldGenerator -RequiredVersion 3.0.0 -Scope CurrentUser
 
 $UserDir = "$env:windir\system32\GroupPolicy\User\registry.pol"
 
