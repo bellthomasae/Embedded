@@ -1,6 +1,6 @@
 __Build Status:__ [![Build status](https://build.powershell.org/guestAuth/app/rest/builds/buildType:(id:ExileWorldGenerator_PublishStatusToGitHub)/statusIcon)](https://build.powershell.org/project.html?projectId=ExileWorldGenerator&tab=projectOverview&guest=1)
 
-# pomalevi
+# Embedded
 PowerShell functions and DSC resource wrappers around the TJX.PolFileEditor.PolFile .NET class.
 
 This is for modifying registry.pol files (Administrative Templates) of local GPOs.  The .NET class code and examples of the original usage can be found at https://gallery.technet.microsoft.com/Read-or-modify-Registrypol-778fed6e .
